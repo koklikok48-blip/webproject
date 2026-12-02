@@ -42,3 +42,37 @@ a { text-decoration: none; }
 .service img { margin: 0 auto; }
 .service h3 { margin-top: 22px; font-size: 16.5px; line-height: 20px; color: #222; }
 .service p { margin: 8px auto 0; width: 258px; font-size: 12.5px; line-height: 22px; color: #888; }
+
+@media screen and (max-width: 1020px) {
+    .container { width: auto; max-width: 960px; padding: 0 20px; box-sizing: border-box; }
+    .logo { left: 37px; }
+    .page-navigation ul { right: 32px; }
+    .services-list { width: auto; }
+    .service { width: 33.33%; padding: 0 10px; box-sizing: border-box; }
+    .service p { width: auto; max-width: 258px; }
+}
+
+@media screen and (max-width: 768px) {
+    .hero { height: auto; padding-bottom: 70px; }
+    .page-navigation .container { height: auto; padding-top: 25px; text-align: center; }
+    .logo { position: static; display: inline-block; }
+    .page-navigation ul { position: static; margin-top: 18px; }
+    .page-navigation li { margin: 0 10px; }
+    .hero-text h2 { padding-top: 60px; font-size: 26px; line-height: 32px; }
+    .hero-text h1 { margin-top: 20px; font-size: 44px; line-height: 50px; padding: 0 15px; }
+    .button { margin-top: 35px; }
+    .services { height: auto; padding-bottom: 40px; }
+    .section-title { padding-top: 60px; }
+    .services-list { margin-top: 40px; }
+    .service { float: none; width: auto; margin-bottom: 40px; padding: 0 20px; }
+    .service p { margin-left: auto; margin-right: auto; max-width: 300px; }
+}
+
+@media screen and (max-width: 480px) {
+    .page-navigation li { margin: 0 6px; }
+    .page-navigation li a { font-size: 12px; }
+    .hero-text h2 { padding-top: 45px; font-size: 20px; line-height: 26px; }
+    .hero-text h1 { font-size: 32px; line-height: 38px; }
+    .button { width: 200px; height: 56px; line-height: 56px; font-size: 16px; }
+    .section-title { font-size: 32px; line-height: 36px; }
+}
